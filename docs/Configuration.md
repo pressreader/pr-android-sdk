@@ -91,6 +91,7 @@ to
 | `hyphenation_disabled` | Enable/disable hyphenation for article details |
 | `reader_external_links_enable` | Enable/disable external links navigation and rendering for Article Details and Replica | true |
 | `book_external_navigation_enabled` | Enable/disable external links navigation inside eBook reader | true |
+| `is_article_inline_player_enabled` | Show/hide inline radio player inside Article Details view | true |
 
 # Home JSON Configuration
 
